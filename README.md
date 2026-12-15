@@ -19,8 +19,9 @@ Designed as a seven-chapter digital birthday gift:
 ```text
 src/
 ├── app/
+│   ├── fonts/               # Self-hosted woff2 fonts (Cormorant Garamond, Plus Jakarta Sans, Caveat, JetBrains Mono)
 │   ├── globals.css          # Theme tokens, glassmorphism, 3D helpers, reduced-motion styles
-│   ├── layout.tsx           # Google Fonts (Cormorant Garamond, Plus Jakarta Sans, Caveat, JetBrains Mono)
+│   ├── layout.tsx           # Self-hosted next/font/local setup, icons & OpenGraph metadata
 │   └── page.tsx             # Entry page rendering ExperienceOrchestrator
 ├── components/
 │   ├── BGMIAirdrop.tsx      # Scene 4 tactical airdrop & reward card
